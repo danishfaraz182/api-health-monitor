@@ -1,0 +1,10 @@
+{
+  "name": "api-health-monitoring-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Simulated monitoring agent that authenticates with JWT and emits realistic demo API telemetry.",
+  "scripts": {
+    "start": "node agent.mjs"
+  }
+}
